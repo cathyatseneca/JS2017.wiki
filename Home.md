@@ -8,3 +8,7 @@
 
 
 ### Recommended books
+
+* [JavaScript the good parts]
+* [JavaScript the definitive guide]
+* [JavaScript patterns]
