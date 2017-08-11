@@ -1,5 +1,6 @@
 ## Introduction to JavaScript
 
+* [JS as a programming language]
 
 ### References
 
