@@ -7,7 +7,7 @@
 * [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of programming languages in general.  Not just JS.  Highly recommended.
 
 
-### Recommended books
+#### Recommended books
 
 * [JavaScript the good parts]
 * [JavaScript the definitive guide]
