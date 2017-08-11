@@ -1,6 +1,6 @@
 ## Introduction to JavaScript
 
-* [JS as a programming language]
+* [JavaScript Intro](js-intro)
 
 ### References
 
