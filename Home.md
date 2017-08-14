@@ -5,7 +5,7 @@
 ### References
 
 * [The MDN - Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
-* [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of programming languages in general.  Not just JS.  Highly recommended.
+* [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of JS.  How it was developed, ideas that led to it etc.  Its a really good history of programming languages lecture.
 
 ### Tools
 
