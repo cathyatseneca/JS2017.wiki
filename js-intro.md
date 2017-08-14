@@ -12,13 +12,15 @@ This workshop will introduce (re-introduce?) JavaScript as a programming languag
 
 ### Types:
 
+Variables in JS are not explicitly typed (you don't say what it is when you declare it).  However values do have types.
+
 * Simple types:
-    * numbers (floating point)
+    * numbers (note that these are floating point)
     * strings
     * booleans
     * null
     * undefined
 * All other values are objects
-    * mutable key collection
+    * mutable key collection (think hash table with key-value pairs)
 
 
