@@ -10,6 +10,6 @@
 
 #### Recommended books
 
-* [JavaScript the good parts]
-* [JavaScript the definitive guide]
-* [JavaScript patterns]
+* JavaScript the Good Parts - Douglas Crockford
+* JavaScript the Definitive Guide - David Flanagan
+* JavaScript Patterns - Stoyan Stefanov
