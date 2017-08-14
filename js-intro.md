@@ -15,12 +15,24 @@ This workshop will introduce (re-introduce?) JavaScript as a programming languag
 Variables in JS are not explicitly typed (you don't say what it is when you declare it).  However values do have types.
 
 * Simple types:
-    * numbers (note that these are floating point)
+    * numbers  (internally 64 bit floating point).  There isn't a distinction between integer and floating point types.  Both are numbers 
     * strings
-    * booleans
+    * booleans (true or false)
     * null
     * undefined
 * All other values are objects
     * mutable key collection (think hash table with key-value pairs)
+
+### Truthy and Falsey
+
+expressions that evaluate to false are:
+  * false  (boolean value)
+  * null
+  * undefined
+  * '' (empty string)
+  * 0
+  * NaN (not a number)
+
+Everything else is truthy
 
 
