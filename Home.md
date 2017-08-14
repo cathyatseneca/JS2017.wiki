@@ -7,6 +7,10 @@
 * [The MDN - Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
 * [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of programming languages in general.  Not just JS.  Highly recommended.
 
+### Tools
+
+* [Thimble](https://thimble.mozilla.org) - an online tool for creating web pages (which you can use for writing js code)
+* [JSLint](http://jslint.com/) - a tool to help you write better JS code
 
 #### Recommended books
 
