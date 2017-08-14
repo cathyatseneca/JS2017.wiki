@@ -13,6 +13,7 @@
 * [Thimble](https://thimble.mozilla.org) - an online tool for creating web pages (which you can use for writing js code)
 * [JSLint](http://jslint.com/) - a tool to help you write better JS code
 
+
 #### Recommended books
 
 * JavaScript the Good Parts - Douglas Crockford
