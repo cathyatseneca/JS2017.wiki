@@ -3,12 +3,12 @@ JavaScript is programming language originally designed for client side web (fron
 This workshop will introduce (re-introduce?) JavaScript as a programming language and look at parts of the language that make it very different from languages like Java and C/C++.  It will look at JavaScript as a language that does more than things like form validation
 
 
-### JavaScript...
+### JavaScript is...
 
 * Is NOT similar to Java, it's name similarity was a marketing thing
 * Is functional, like Lisp... but with C syntax
 * Is Loosely typed
-* Has Objects (but doesn't need classes to create them, very different from C/C++ and Java)
+* Object Oriented (but doesn't need classes to create them, very different from C/C++ and Java)
 
 ### Types:
 
