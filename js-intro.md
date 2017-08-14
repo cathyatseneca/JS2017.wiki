@@ -5,9 +5,10 @@ This workshop will introduce (re-introduce?) JavaScript as a programming languag
 
 ### JavaScript is...
 
-* Is NOT similar to Java, it's name similarity was a marketing thing
-* Is functional, like Lisp... but with C syntax
-* Is Loosely typed
+* Also Known as ECMAScript, LiveScript, JScript...
+* NOT based on Java, common C syntax.  Name similarity was marketing thing.
+* Functional, like Lisp... but with C syntax
+* Loosely typed
 * Object Oriented (but doesn't need classes to create them, very different from C/C++ and Java)
 
 ### Types:
@@ -34,5 +35,9 @@ expressions that evaluate to false are:
   * NaN (not a number)
 
 Everything else is truthy
+
+### Scoping
+
+In JavaScript, variables have function scope and not block scope as you would expect.
 
 
