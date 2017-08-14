@@ -10,7 +10,7 @@
 ### Tools
 
 * [Atom](https://atom.io/) - open source, modern text editor.
-* [Thimble](https://thimble.mozilla.org) - an online tool for creating web pages (which you can use for writing js code)
+* [Thimble](https://thimble.mozilla.org) - an online tool for creating web pages (which you can use for writing and testing js code)
 * [JSLint](http://jslint.com/) - a tool to help you write better JS code
 
 
