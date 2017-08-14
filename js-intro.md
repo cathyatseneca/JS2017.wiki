@@ -10,4 +10,15 @@ This workshop will introduce (re-introduce?) JavaScript as a programming languag
 * Is Loosely typed
 * Has Objects (but doesn't need classes to create them, very different from C/C++ and Java)
 
+### Types:
+
+* Simple types:
+    * numbers (floating point)
+    * strings
+    * booleans
+    * null
+    * undefined
+* All other values are objects
+    * mutable key collection
+
 
