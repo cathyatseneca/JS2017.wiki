@@ -38,6 +38,6 @@ Everything else is truthy
 
 ### Scoping
 
-In JavaScript, variables have function scope and not block scope as you would expect.
+In JavaScript, variables have lexical scope and not block scope as you would expect.
 
 
