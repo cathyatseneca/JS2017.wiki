@@ -9,8 +9,12 @@
 
 ### Workshop:
 
-* [Hello World](https://thimble.mozilla.org/projects/304086/remix);
-* [
+* [Hello World](https://thimble.mozilla.org/projects/304086/remix)
+* [Expressions](https://thimble.mozilla.org/projects/304088/remix)
+* [Truthy and Falsey](https://thimble.mozilla.org/projects/304089/remix)
+* [Object Literals](https://thimble.mozilla.org/projects/304090/remix)
+* [Array](https://thimble.mozilla.org/projects/304091/remix)
+* [Functions](https://thimble.mozilla.org/projects/304092/remix)
 
 ### Tools
 
