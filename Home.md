@@ -3,11 +3,6 @@
 * [JavaScript Intro](js-intro)
 * [Presentation Slides](https://prezi.com/dyhmngagrzke/introduction-to-javascript-cemc2017/)
 
-### References
-
-* [The MDN - Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
-* [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of JS.  How it was developed, ideas that led to it etc.  Its a really good history of programming languages lecture.
-
 ### Workshop:
 
 * [Hello World](https://thimble.mozilla.org/projects/304086/remix)
@@ -17,7 +12,13 @@
 * [Array](https://thimble.mozilla.org/projects/304091/remix)
 * [Functions](https://thimble.mozilla.org/projects/304092/remix)
 
+### References
+
+* [The MDN - Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+* [Crockford on JavaScript: The Early Years ](https://youtu.be/JxAXlJEmNMg?t=1s) - this is a really good video for history of JS.  How it was developed, ideas that led to it etc.  Its a really good history of programming languages lecture.
+
 ### Tools
+
 
 * [Atom](https://atom.io/) - open source, modern text editor.
 * [Thimble](https://thimble.mozilla.org) - an online tool for creating web pages (which you can use for writing and testing js code)
