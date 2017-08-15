@@ -1,6 +1,7 @@
 ## Introduction to JavaScript
 
 * [JavaScript Intro](js-intro)
+* [Presentation Slides](https://prezi.com/dyhmngagrzke/introduction-to-javascript-cemc2017/)
 
 ### References
 
