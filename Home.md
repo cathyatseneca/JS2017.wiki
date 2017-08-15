@@ -12,7 +12,7 @@
 * [Array](https://thimble.mozilla.org/projects/304091/remix)
 * [Functions](https://thimble.mozilla.org/projects/304092/remix)
 * [Scope](https://thimble.mozilla.org/projects/304192/remix)
-* [Functional Pattern]()
+* [Functional Pattern](https://thimble.mozilla.org/projects/304196/remix)
 
 ### References
 
