@@ -11,7 +11,8 @@
 * [Object Literals](https://thimble.mozilla.org/projects/304090/remix)
 * [Array](https://thimble.mozilla.org/projects/304091/remix)
 * [Functions](https://thimble.mozilla.org/projects/304092/remix)
-
+* [Scope](https://thimble.mozilla.org/projects/304192/remix)
+* [Not Classes]()
 ### References
 
 * [The MDN - Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
